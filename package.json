@@ -1,0 +1,16 @@
+{
+  "name": "caesar-shift-tool",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Caesar shift encoder and decoder with alphabet detection",
+  "author": "Ethan Parker",
+  "license": "MIT",
+  "bin": {
+    "caesar": "./src/cli.ts"
+  },
+  "scripts": {
+    "start": "node --experimental-strip-types src/cli.ts",
+    "test": "node --experimental-strip-types --test tests/*.test.ts"
+  }
+}
